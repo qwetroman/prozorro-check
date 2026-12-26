@@ -1,0 +1,27 @@
+{
+ "updated_at": "2026-12-26T20:40:33.835934+00:00",
+ "n": 316,
+ "cv": {
+  "cv_accuracy": 0.756,
+  "cv_auc": 0.778,
+  "baseline_accuracy": 0.611
+ },
+ "live": null,
+ "live_last30": null,
+ "live_random": null,
+ "best": {
+  "file": "model-2026-12-20-n316-auc0.778.json",
+  "trained_at": "2026-12-20T01:18:13.774321+00:00",
+  "n": 316,
+  "metrics": {
+   "cv_accuracy": 0.756,
+   "cv_auc": 0.778,
+   "baseline_accuracy": 0.611
+  }
+ },
+ "compare": null,
+ "use": "current",
+ "alerted": false,
+ "alert_now": false,
+ "text": "🤖 Модель: рішень 316\nПерехресна перевірка: 76%, AUC 0.778 (базова 61%)\nВипадкові з нижчих (🎲): рішень ще немає\nНайкращий знімок: n=316, AUC 0.778 (2026-12-20)\nПорядок показу визначає поточна модель."
+}
